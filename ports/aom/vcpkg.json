@@ -3,7 +3,7 @@
   "version-semver": "3.5.0",
   "port-version": 1,
   "description": "AV1 codec library",
-  "homepage": "https://aomedia.googlesource.com/aom",
+  "homepage": "https://github.com/ScuffleCloud/aom-mirror",
   "license": "BSD-2-Clause",
   "dependencies": [
     {

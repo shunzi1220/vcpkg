@@ -10,7 +10,8 @@ vcpkg_add_to_path(${PERL_PATH})
 
 vcpkg_from_git(
     OUT_SOURCE_PATH SOURCE_PATH
-    URL "https://aomedia.googlesource.com/aom"
+    # URL "https://aomedia.googlesource.com/aom"
+    URL "https://github.com/ScuffleCloud/aom-mirror"
     REF 9a83c6a5a55c176adbce740e47d3512edfc9ae71 # v3.5.0
     PATCHES
         aom-rename-static.diff
